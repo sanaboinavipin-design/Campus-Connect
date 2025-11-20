@@ -1,0 +1,48 @@
+{
+  "ticketTypes": [
+    {
+      "id": 1,
+      "name": "Gold Delegate Pass",
+      "price": "₹20,000",
+      "gst": "18% GST will be additional",
+      "description": "Exclusive access for premium delegates with priority benefits.",
+      "features": [
+        "Priority venue registration",
+        "Preferred conference seating",
+        "Access to investor gold lounge",
+        "B2B networking opportunities",
+        "Complimentary lunch and refreshments",
+        "Full access to all sessions, exhibitions, and events"
+      ],
+      "ribbonClass": "gold"
+    },
+    {
+      "id": 2,
+      "name": "Silver Delegate Pass",
+      "price": "₹12,000",
+      "gst": "18% GST will be additional",
+      "description": "Standard access for delegates with essential networking features.",
+      "features": [
+        "Access to all conference sessions",
+        "Networking opportunities",
+        "Entry to exhibitions and startup pods",
+        "Digital certificate of participation",
+        "Basic refreshments"
+      ],
+      "ribbonClass": "silver"
+    },
+    {
+      "id": 3,
+      "name": "Bronze Delegate Pass",
+      "price": "₹500",
+      "gst": "18% GST will be additional",
+      "description": "Basic visitor pass for general access to the event.",
+      "features": [
+        "Entry to the event venue",
+        "Access to exhibitions and public sessions",
+        "Opportunity to explore startup showcases"
+      ],
+      "ribbonClass": "bronze"
+    }
+  ]
+}

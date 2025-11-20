@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vipin - Campus Profile</title>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <style>
+    :root {
+      --background: 249 250 251;
+      --foreground: 17 24 39;
+      --card: 255 255 255;
+      --border: 229 231 235;
+      --primary: 99 102 241;
+      --muted: 249 250 251;
+      --muted-foreground: 107 114 128;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: rgb(var(--background));
+      color: rgb(var(--foreground));
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 2rem 1rem;
+    }
+
+    h1 { font-size: 1.875rem; font-weight: 700; margin: 0; }
+    h2 { font-size: 1.25rem; font-weight: 600; margin: 0 0 0.25rem 0; }
+
+    .card {
+      background: rgb(var(--card));
+      border-radius: 0.5rem;
+      border: 1px solid rgb(var(--border));
+      box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 1.5rem 1.5rem 1rem;
+      border-bottom: 1px solid rgb(var(--border));
+    }
+
+    .card-header p {
+      color: rgb(var(--muted-foreground));
+      font-size: 0.875rem;
+      margin: 0;
+    }
+
+    .card-content {
+      padding: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.75rem;
+      background: #f3f4f6;
+      color: #374151;
+      font-size: 0.875rem;
+      font-weight: 500;
+      border-radius: 0.375rem;
+    }
+
+    .btn {
+      background: #6366f1;
+      color: white;
+      border: none;
+      padding: 0.5rem 1rem;
+      border-radius: 0.375rem;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .btn:hover { background: #4f46e5; }
+
+    .avatar {
+      width: 8rem;
+      height: 8rem;
+      border-radius: 9999px;
+      background: linear-gradient(to bottom right, #6366f1, #8b5cf6);
+      color: white;
+      font-size: 3.5rem;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .stat-icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 0.5rem;
+      background: #e0e7ff;
+      color: #6366f1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .item-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0.75rem 1rem;
+      background: rgb(var(--muted));
+      border-radius: 0.5rem;
+    }
+
+    .achievement {
+      display: flex;
+      gap: 0.75rem;
+      padding: 1rem;
+      background: rgb(var(--muted));
+      border-radius: 0.5rem;
+    }
+
+    .achievement-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 9999px;
+      background: #fef9c3;
+      color: #ca8a04;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .grid { display: grid; gap: 1.5rem; }
+    .grid-cols-1 { grid-template-columns: 1fr; }
+
+    @media (min-width: 768px) {
+      .md\\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .md\\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .flex { display: flex; }
+    .flex-col { flex-direction: column; }
+    .items-center { align-items: center; }
+    .gap-2 { gap: 0.5rem; }
+    .gap-3 { gap: 0.75rem; }
+    .gap-4 { gap: 1rem; }
+    .gap-6 { gap: 1.5rem; }
+    .space-y-4 > * + * { margin-top: 1rem; }
+    .space-y-6 > * + * { margin-top: 1.5rem; }
+    .text-muted { color: rgb(var(--muted-foreground)); }
+    .text-sm { font-size: 0.875rem; }
+    .font-medium { font-weight: 500; }
+    .text-2xl { font-size: 1.5rem; }
+  </style>
+</head>
+<body>
+
+  <div class="container space-y-6">
+
+    <!-- Main Profile Card -->
+    <div class="card">
+      <div class="card-content">
+        <div class="flex flex-col md:flex-row gap-6">
+          <div class="avatar">V</div>
+          <div class="flex-1 space-y-4">
+            <div>
+              <h1>Vipin</h1>
+              <div class="flex gap-2 mt-2">
+                <span class="badge">Computer Science</span>
+                <span class="badge">2nd Year</span>
+              </div>
+              <p class="text-muted mt-3">Passionate about technology, photography, and making a difference. Love connecting with fellow students and exploring new ideas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-muted">
+              <div class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> vipinsanaboina@gmail.com</div>
+              <div class="flex items-center gap-2"><i data-lucide="map-pin" class="w-4 h-4"></i> BML Munjal University</div>
+              <div class="flex items-center gap-2"><i data-lucide="calendar" class="w-4 h-4"></i> Joined August 2024</div>
+            </div>
+
+            <button class="btn">Edit Profile</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats -->
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="card"><div class="card-content"><div class="flex items-center gap-4"><div class="stat-icon"><i data-lucide="calendar" class="w-6 h-6"></i></div><div><div class="text-2xl font-bold">23</div><p class="text-muted text-sm">Events Attended</p></div></div></div></div>
+      <div class="card"><div class="card-content"><div class="flex items-center gap-4"><div class="stat-icon"><i data-lucide="users" class="w-6 h-6"></i></div><div><div class="text-2xl font-bold">8</div><p class="text-muted text-sm">Groups Joined</p></div></div></div></div>
+      <div class="card"><div class="card-content"><div class="flex items-center gap-4"><div class="stat-icon"><i data-lucide="message-square" class="w-6 h-6"></i></div><div><div class="text-2xl font-bold">47</div><p class="text-muted text-sm">Discussions</p></div></div></div></div>
+    </div>
+
+    <!-- My Groups & Upcoming Events — NOW SIDE BY SIDE ON DESKTOP -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- My Groups -->
+      <div class="card">
+        <div class="card-header">
+          <h2>My Groups</h2>
+          <p>Groups you're a member of</p>
+        </div>
+        <div class="card-content space-y-3">
+          <div class="item-card"><div><p class="font-medium">Coding Club</p><p class="text-muted text-sm">156 members</p></div><i data-lucide="users" class="w-5 h-5 text-gray-400"></i></div>
+          <div class="item-card"><div><p class="font-medium">Entrepreneurship Network</p><p class="text-muted text-sm">124 members</p></div><i data-lucide="users" class="w-5 h-5 text-gray-400"></i></div>
+          <div class="item-card"><div><p class="font-medium">Environmental Club</p><p class="text-muted text-sm">87 members</p></div><i data-lucide="users" class="w-5 h-5 text-gray-400"></i></div>
+        </div>
+      </div>
+
+      <!-- Upcoming Events -->
+      <div class="card">
+        <div class="card-header">
+          <h2>Upcoming Events</h2>
+          <p>Events you're registered for</p>
+        </div>
+        <div class="card-content space-y-3">
+          <div class="item-card"><div><p class="font-medium">Career Fair 2024</p><p class="text-muted text-sm">Nov 28</p></div><i data-lucide="calendar" class="w-5 h-5 text-gray-400"></i></div>
+          <div class="item-card"><div><p class="font-medium">Music Night</p><p class="text-muted text-sm">Dec 5</p></div><i data-lucide="calendar" class="w-5 h-5 text-gray-400"></i></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Achievements -->
+    <div class="card">
+      <div class="card-header">
+        <h2>Achievements</h2>
+        <p>Your campus connect milestones</p>
+      </div>
+      <div class="card-content">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="achievement"><div class="achievement-icon"><i data-lucide="award" class="w-5 h-5"></i></div><div><p class="font-medium">Early Adopter</p><p class="text-muted text-sm">Joined Campus Connect in the first month</p></div></div>
+          <div class="achievement"><div class="achievement-icon"><i data-lucide="award" class="w-5 h-5"></i></div><div><p class="font-medium">Social Butterfly</p><p class="text-muted text-sm">Attended 20+ events</p></div></div>
+          <div class="achievement"><div class="achievement-icon"><i data-lucide="award" class="w-5 h-5"></i></div><div><p class="font-medium">Discussion Leader</p><p class="text-muted text-sm">Started 10+ discussions</p></div></div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>
